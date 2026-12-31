@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agencia Tarugo · Comunicación con oficio</title>
+<meta name="description" content="Agencia de comunicación para pymes y profesionales. Ordenamos tu mensaje, lo armamos con oficio y lo hacemos durar: redes, web y consultoría.">
+<meta property="og:title" content="Agencia Tarugo · Comunicación con oficio">
+<meta property="og:description" content="Ordenamos tu mensaje, lo armamos con oficio y lo hacemos durar.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2E1A5C">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&amp;family=Inter:wght@400;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF9F6}
+a{color:#2E1A5C}a:hover{color:#5B4A8A}
+a:focus-visible,button:focus-visible{outline:3px solid #5B4A8A;outline-offset:3px}
+.dk a:focus-visible,.dk button:focus-visible{outline-color:#C8F04A}
+.lbl{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.rn{clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%)}
+.rnl{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.nl{text-decoration:none;font-size:15px;color:#2E1A5C;padding:10px 2px;text-underline-offset:8px;text-decoration-thickness:3px}
+.nl:hover{color:#2E1A5C;text-decoration:underline;text-decoration-color:#6A4BC4}
+.bp{background:#C8F04A;color:#2E1A5C;transition:background .2s cubic-bezier(.22,1,.36,1)}.bp:hover{background:#B6DE38;color:#2E1A5C}.bp:active{background:#A3CB2C}
+.bs{color:#2E1A5C;box-shadow:inset 0 0 0 2px #2E1A5C;transition:background .2s}.bs:hover{background:#C9B8FF;color:#2E1A5C}
+.bsd{color:#FAF9F6;box-shadow:inset 0 0 0 2px #FAF9F6;transition:background .2s,color .2s}.bsd:hover{background:#FAF9F6;color:#2E1A5C}
+.ar{display:inline-block;transition:transform .2s cubic-bezier(.22,1,.36,1)}a:hover .ar{transform:translateX(4px)}
+.soc{color:#2E1A5C;transition:background .2s}.soc:hover{background:#F1EEF8;color:#2E1A5C}
+.socd{color:#FAF9F6;transition:color .2s}.socd:hover{color:#C8F04A}
+/* Hero · llegada, encastre, síntesis */
+.pt{animation:pT .4s cubic-bezier(.22,1,.36,1) .15s both}.pb{animation:pB .4s cubic-bezier(.22,1,.36,1) .15s both}
+.tg{animation:tG .3s cubic-bezier(.22,1,.36,1) .6s both}
+.ct{animation:cT .4s cubic-bezier(.22,1,.36,1) 1s both;transform-origin:0 50%}
+.cv{animation:cV .4s cubic-bezier(.22,1,.36,1) 1.2s both;transform-origin:50% 0}
+.fd{animation:fD .4s cubic-bezier(.22,1,.36,1) both}
+.sym .pt,.sym .pb{transition:translate .3s cubic-bezier(.22,1,.36,1)}
+.sym:hover .pt{translate:0 -14px}.sym:hover .pb{translate:0 14px}
+@keyframes pT{from{transform:translateY(-160px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pB{from{transform:translateY(160px);opacity:0}to{transform:none;opacity:1}}
+@keyframes tG{from{transform:translateX(-260px)}to{transform:none}}
+@keyframes cT{from{transform:scaleX(0)}to{transform:none}}
+@keyframes cV{from{transform:scaleY(0)}to{transform:none}}
+@keyframes fD{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.vc .hp{transition:transform .3s cubic-bezier(.22,1,.36,1)}.vc:hover .hp{transform:translateX(10px)}
+/* Servicios · pestañas y demos */
+.tab{background:#FAF9F6;color:#2E1A5C;box-shadow:inset 0 0 0 1.5px #2E1A5C;cursor:pointer;transition:background .2s,color .2s}
+.tab:hover{background:#F1EEF8}.tab.on{background:#2E1A5C;color:#FAF9F6}
+.dp{animation:dP .3s cubic-bezier(.22,1,.36,1) both}
+.st{animation:sT .2s cubic-bezier(.22,1,.36,1) 1.1s both}
+.wb{animation:wB .35s cubic-bezier(.22,1,.36,1) both}
+.cur{animation:cuR 1s cubic-bezier(.22,1,.36,1) 1.3s both}
+.hl{animation:hL .2s linear 2.2s both}
+.ck{animation:cK .2s cubic-bezier(.22,1,.36,1) both}
+.ln{animation:cT .4s cubic-bezier(.22,1,.36,1) both;transform-origin:0 50%}
+@keyframes dP{from{transform:translateY(-40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes sT{from{transform:scale(1.5);opacity:0}to{transform:none;opacity:1}}
+@keyframes wB{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+@keyframes cuR{from{transform:translate(120px,90px)}to{transform:none}}
+@keyframes hL{from{background:#FAF9F6}to{background:#FF7A59}}
+@keyframes cK{from{transform:scale(0)}to{transform:none}}
+/* Cómo trabajamos · hover y encastre al scroll */
+.sc{transition:translate .3s cubic-bezier(.22,1,.36,1),background .3s}.sc:hover{translate:0 -8px;background:#4A3780}.sc4:hover{background:#B6DE38}
+.sc .num{display:inline-block;transition:transform .3s cubic-bezier(.22,1,.36,1),color .3s}.sc:hover .num{transform:translateX(8px);color:#C8F04A}.sc4:hover .num{color:#2E1A5C}
+.bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:#C8F04A;transform:scaleX(0);transform-origin:0 50%;transition:transform .4s cubic-bezier(.22,1,.36,1)}.sc4 .bar{background:#2E1A5C}.sc:hover .bar{transform:none}
+.jt{transition:translate .3s cubic-bezier(.22,1,.36,1),scale .3s cubic-bezier(.22,1,.36,1)}.sc:hover .jt{translate:4px 0;scale:1.3}
+.pc .ps{transition:transform .4s cubic-bezier(.22,1,.36,1)}.pc:hover .ps{transform:scale(1.05)}
+.pc{transition:translate .3s cubic-bezier(.22,1,.36,1)}.pc:hover{translate:0 -6px}
+.ti{background:#C9B8FF;transition:background .2s}.fc:hover .ti{background:#C8F04A}
+.cara{transition:translate .3s cubic-bezier(.22,1,.36,1)}.cara:hover{translate:0 -8px}
+.wa{background:#2E1A5C;color:#FAF9F6}.wa-t{max-width:0;overflow:hidden;transition:max-width .3s cubic-bezier(.22,1,.36,1)}
+.wa:hover .wa-t,.wa:focus-visible .wa-t{max-width:120px}.wa:hover{color:#FAF9F6}
+@supports (animation-timeline: view()){
+.zo{animation:zO linear both;animation-timeline:view();animation-range:exit 0% exit 70%}
+.zi{animation:zI linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+.rv{animation:fD linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+.ce{animation:cE linear both;animation-timeline:view();animation-range:entry 10% entry 70%}
+.cg{animation:tG linear both;animation-timeline:view();animation-range:entry 40% entry 90%}
+.s1,.s2,.s3,.s4{animation:sIn linear both;animation-timeline:view()}
+.s1{animation-range:entry 0% entry 45%}.s2{animation-range:entry 10% entry 55%}.s3{animation-range:entry 20% entry 65%}.s4{animation-range:entry 30% entry 75%}
+.jt{animation:jIn linear both;animation-timeline:view();animation-range:entry 60% entry 100%}
+@keyframes sIn{from{transform:translateX(-60px);opacity:0}to{transform:none;opacity:1}}
+@keyframes jIn{from{transform:translateX(-40px) scale(0)}to{transform:none}}
+@keyframes zO{to{clip-path:inset(28px round 2px);transform:scale(.97)}}
+@keyframes zI{from{clip-path:inset(4% 6% round 2px);transform:scale(.9)}to{clip-path:inset(0 round 2px);transform:none}}
+@keyframes cE{from{transform:translateX(220px)}to{transform:none}}
+}
+@media (max-width:1000px){.jn{display:none}}
+@media (max-width:760px){.nl,header .soc{display:none !important}#inicio h1{font-size:clamp(42px,12vw,64px) !important}}
+@media (max-width:760px){.cta-e{transform:scale(.55);transform-origin:100% 100%}}
+.still *{animation:none !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+.panel{display:contents}.panel[hidden]{display:none}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page" style="font-family: Inter, system-ui, sans-serif; color: #2E1A5C; background: #FAF9F6; width: 100%; overflow-x: hidden">
+
+<header style="position: sticky; top: 0; z-index: 20; background: #FAF9F6; border-bottom: 1px solid #DCD3F2; padding: 12px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<a href="#inicio" aria-label="Agencia Tarugo, inicio" style="display: flex; align-items: center; min-height: 44px"><img src="tarugo-logo-principal.svg" alt="tarugo" style="height: 36px; width: auto; display: block"></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 22px; align-items: center">
+<a class="nl" href="#servicios">Servicios</a>
+<a class="nl" href="#enfoque">Enfoque</a>
+<a class="nl" href="#metodo">Cómo trabajamos</a>
+<a class="nl" href="#proyectos">Proyectos</a>
+<a class="nl" href="#nosotros">Nosotros</a>
+<span style="display: flex; gap: 2px">
+<a class="soc" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram de Tarugo" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6" fill="none" stroke="currentColor" stroke-width="2.2"></rect><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"></circle><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"></circle></svg></a>
+<a class="soc" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn de Tarugo" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><mask id="lih"><rect width="24" height="24" fill="#fff"></rect><rect x="5.6" y="9.4" width="2.8" height="9" fill="#000"></rect><circle cx="7" cy="6.4" r="1.65" fill="#000"></circle><path d="M10.6 9.4h2.7v1.25c.45-.85 1.5-1.45 2.85-1.45 2.3 0 3 1.5 3 3.6v5.6h-2.8v-4.9c0-1.05-.3-1.8-1.35-1.8s-1.6.75-1.6 1.8v4.9h-2.8z" fill="#000"></path></mask><rect x="2" y="2" width="20" height="20" rx="3.4" fill="currentColor" mask="url(#lih)"></rect></svg></a>
+</span>
+<a class="bp rn" href="mailto:hola@agenciatarugo.com.ar?subject=Quiero%20agendar%20una%20charla" style="text-decoration: none; font-size: 15px; font-weight: 600; padding: 0 20px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px">Hablemos <span class="ar">→</span></a>
+</nav>
+</div>
+</header>
+
+<section id="inicio" class="dk" style="padding: 0; box-sizing: border-box">
+<div class="zo" style="background: #2E1A5C; background-image: repeating-linear-gradient(90deg, #3A2570 0 1px, transparent 1px 8.333%); padding: 96px 6% 120px; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<span class="lbl fd" style="color: #C8F04A">Comunicación para pymes y profesionales</span>
+<h1 class="fd" style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(64px, 9vw, 128px); line-height: 0.9; letter-spacing: -0.01em; color: #FAF9F6; animation-delay: .1s">Comunicación con oficio.</h1>
+<p class="fd" style="margin: 0; font-size: 20px; line-height: 1.6; color: #E9E3FA; max-width: 520px; animation-delay: .25s">Tu trabajo ya es bueno. Hagamos que se sostenga: ordenamos tu mensaje, lo armamos con oficio y lo hacemos durar.</p>
+<div class="fd" style="display: flex; flex-wrap: wrap; gap: 14px; animation-delay: .4s">
+<a class="bp rn" href="mailto:hola@agenciatarugo.com.ar?subject=Quiero%20agendar%20una%20charla" style="text-decoration: none; font-weight: 600; font-size: 17px; padding: 0 30px; min-height: 56px; display: inline-flex; align-items: center; gap: 10px">Agendá una charla <span class="ar">→</span></a>
+<a class="bsd rn" href="#servicios" style="text-decoration: none; font-weight: 600; font-size: 17px; padding: 0 28px; min-height: 56px; display: inline-flex; align-items: center">Ver servicios</a>
+</div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
+<div class="sym" role="img" aria-label="El símbolo de Tarugo: dos piezas unidas por un tarugo lima" style="position: relative; width: 300px; height: 380px">
+<div class="ct" aria-hidden="true" style="position: absolute; left: 54px; top: 0; width: 192px; display: flex; flex-direction: column; gap: 6px; align-items: center">
+<span class="lbl" style="font-size: 12px; color: #C9B8FF">↔ lo justo</span>
+<span style="width: 192px; height: 1px; background: #C9B8FF; position: relative; display: block"></span>
+</div>
+<div class="pt" style="position: absolute; left: 54px; top: 46px; width: 192px; height: 104px; background: #FAF9F6"></div>
+<div class="tg" style="position: absolute; left: 110px; top: 140px; width: 80px; height: 80px; border-radius: 50%; background: #C8F04A; z-index: 2"></div>
+<div class="pb" style="position: absolute; left: 54px; top: 210px; width: 192px; height: 104px; background: #FAF9F6"></div>
+<div class="cv" aria-hidden="true" style="position: absolute; left: 270px; top: 46px; height: 268px; width: 1px; background: #C9B8FF"></div>
+<span class="lbl fd" aria-hidden="true" style="position: absolute; left: 54px; top: 336px; font-size: 12px; color: #C9B8FF; animation-delay: 1.3s">tolerancia: cero humo</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 6%; box-sizing: border-box">
+<div class="rv" style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<span class="lbl" style="color: #6A4BC4">El desafío</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">Te recomiendan. Pero en internet, no se nota.</h2>
+</div>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 0; padding-top: 32px">
+<p style="margin: 0 0 24px; font-size: 19px; line-height: 1.65; color: #3F2D6E">Sos muy bueno en lo que hacés y tus clientes lo saben. Pero cuando alguien nuevo te busca, encuentra una web desactualizada, un perfil genérico o nada.</p>
+<div style="display: flex; gap: 20px; padding: 18px 0; border-top: 1px solid #DCD3F2"><span class="lbl" style="color: #5B4A8A">01</span><span style="font-size: 17px; color: #3F2D6E">Tenés web, redes y folletos, y cada uno dice otra cosa.</span></div>
+<div style="display: flex; gap: 20px; padding: 18px 0; border-top: 1px solid #DCD3F2; border-bottom: 1px solid #DCD3F2"><span class="lbl" style="color: #5B4A8A">02</span><span style="font-size: 17px; color: #3F2D6E">Ya te prometieron resultados y te quedaste con un PDF lindo.</span></div>
+<p style="margin: 28px 0 0; font-family: Archivo, sans-serif; font-stretch: 85%; font-weight: 600; font-size: 24px; line-height: 1.35">Tu web no necesita más cosas. <span style="background: #C8F04A; padding: 0 .15em">Necesita que las que tiene encajen.</span></p>
+</div>
+</div>
+</section>
+
+<section id="enfoque" style="background: #F1EEF8; padding: 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
+<span class="lbl" style="color: #6A4BC4">Nuestro enfoque</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">Tres pilares, un encastre.</h2>
+</div>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3F2D6E; max-width: 440px">Cada pilar es una parte de nuestro símbolo. Juntas, sostienen tu comunicación.</p>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px">
+<div class="vc" style="position: relative; background: #FFFDFB; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div aria-hidden="true" style="height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center"><span class="hp" style="width: 96px; height: 52px; background: #2E1A5C; display: block"></span><span style="width: 40px; height: 40px; border-radius: 50%; background: #DCD3F2; margin: -8px 0; position: relative; z-index: 2; display: block"></span><span style="width: 96px; height: 52px; background: #DCD3F2; display: block"></span></div>
+<span class="lbl" style="color: #5B4A8A">01 · La pieza de arriba</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px">Encastre</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F2D6E">Las piezas encajan antes de mostrarse. Primero la estructura, después las palabras.</p>
+<span class="jn" aria-hidden="true" style="position: absolute; right: -20px; top: 70px; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; color: #6A4BC4; z-index: 3">+</span>
+</div>
+<div class="vc" style="position: relative; background: #FFFDFB; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div aria-hidden="true" style="height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="width: 96px; height: 52px; background: #DCD3F2; display: block"></span><span class="hp" style="width: 40px; height: 40px; border-radius: 50%; background: #C8F04A; margin: -8px 0; position: relative; z-index: 2; display: block; box-shadow: 0 0 0 2px #2E1A5C"></span><span style="width: 96px; height: 52px; background: #DCD3F2; display: block"></span></div>
+<span class="lbl" style="color: #5B4A8A">02 · El tarugo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px">Sin humo</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F2D6E">Decimos lo que es. Cero palabras infladas y promesas que se pueden medir.</p>
+<span class="jn" aria-hidden="true" style="position: absolute; right: -20px; top: 70px; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; color: #6A4BC4; z-index: 3">+</span>
+</div>
+<div class="vc" style="position: relative; background: #FFFDFB; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div aria-hidden="true" style="height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="width: 96px; height: 52px; background: #DCD3F2; display: block"></span><span style="width: 40px; height: 40px; border-radius: 50%; background: #DCD3F2; margin: -8px 0; position: relative; z-index: 2; display: block"></span><span class="hp" style="width: 96px; height: 52px; background: #2E1A5C; display: block"></span></div>
+<span class="lbl" style="color: #5B4A8A">03 · La pieza de abajo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px">Oficio</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F2D6E">Trabajo hecho a mano y con precisión, que aguanta el uso.</p>
+<span class="jn" aria-hidden="true" style="position: absolute; right: -20px; top: 70px; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; color: #6A4BC4; z-index: 3">=</span>
+</div>
+<div style="background: #2E1A5C; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div aria-hidden="true" style="height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="width: 96px; height: 52px; background: #FAF9F6; display: block"></span><span style="width: 40px; height: 40px; border-radius: 50%; background: #C8F04A; margin: -8px 0; position: relative; z-index: 2; display: block"></span><span style="width: 96px; height: 52px; background: #FAF9F6; display: block"></span></div>
+<span class="lbl" style="color: #C8F04A">El resultado</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; color: #FAF9F6">Una marca que aguanta</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9B8FF">Web, redes y propuestas que dicen lo mismo y se sostienen solas.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="servicios" style="padding: 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<span class="lbl" style="color: #6A4BC4">Servicios</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">No hacemos de todo. Hacemos esto bien.</h2>
+</div>
+<div role="group" aria-label="Elegí un servicio" style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="tab rn on" aria-pressed="true" data-tab="redes" style="border: 0; font: 600 15px Inter, sans-serif; padding: 0 20px; min-height: 48px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 40 40" aria-hidden="true"><rect x="1.25" y="1.25" width="37.5" height="37.5" fill="none" stroke="#C8F04A" stroke-width="5"></rect></svg>redes</button>
+<button type="button" class="tab rn" aria-pressed="false" data-tab="web" style="border: 0; font: 600 15px Inter, sans-serif; padding: 0 20px; min-height: 48px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#FF7A59"></rect></svg>web</button>
+<button type="button" class="tab rn" aria-pressed="false" data-tab="cons" style="border: 0; font: 600 15px Inter, sans-serif; padding: 0 20px; min-height: 48px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 40 40" aria-hidden="true"><path d="M0 0H28L40 12V40H0Z" fill="#9B82EA"></path></svg>consultoría</button>
+</div>
+<div class="zi dk" style="background: #2E1A5C; border-radius: 2px; padding: 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+
+<div class="panel" data-panel="redes">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<div style="display: flex; align-items: center; gap: 16px"><svg width="56" height="56" viewBox="0 0 40 40" aria-hidden="true"><rect x="1.25" y="1.25" width="37.5" height="37.5" fill="none" stroke="#C8F04A" stroke-width="2.5"></rect><rect x="6" y="6" width="28" height="28" fill="none" stroke="#C8F04A" stroke-width="1"></rect></svg><span style="display: flex; flex-direction: column"><span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 60px; line-height: .9; color: #FAF9F6">redes</span><span class="lbl" style="font-size: 12px; color: #C9B8FF">por tarugo</span></span></div>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 85%; font-weight: 600; font-size: 26px; line-height: 1.3; color: #FAF9F6">Publicar con criterio, no por publicar.</p>
+<p class="lbl" style="margin: 0; color: #C9B8FF">Contenido · Comunidad · Newsletter</p>
+</div>
+<div aria-hidden="true" style="flex: 1 1 420px; min-height: 340px; background: #3F2D6E; border-radius: 2px; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<div style="display: grid; grid-template-columns: repeat(3, 72px); gap: 10px">
+<span class="dp" style="height: 72px; background: #FAF9F6; animation-delay: .05s"></span><span class="dp" style="height: 72px; background: #C9B8FF; animation-delay: .13s"></span><span class="dp" style="height: 72px; background: #2E1A5C; animation-delay: .21s"></span>
+<span class="dp" style="height: 72px; background: #C9B8FF; animation-delay: .29s"></span><span class="dp" style="height: 72px; background: #2E1A5C; animation-delay: .37s"></span><span class="dp" style="height: 72px; background: #FAF9F6; animation-delay: .45s"></span>
+<span class="dp" style="height: 72px; background: #2E1A5C; animation-delay: .53s"></span><span class="dp" style="height: 72px; background: #FAF9F6; animation-delay: .61s"></span><span class="dp" style="height: 72px; background: #C9B8FF; animation-delay: .69s"></span>
+</div>
+<div class="st" style="position: absolute; right: 40px; bottom: 36px; padding: 12px 16px; border: 2.5px solid #C8F04A; outline: 1px solid #C8F04A; outline-offset: -8px; background: #2E1A5C"><span class="lbl" style="color: #C8F04A; font-size: 12px">con criterio</span></div>
+</div>
+</div>
+
+<div class="panel" data-panel="web" hidden>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<div style="display: flex; align-items: center; gap: 16px"><svg width="56" height="56" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#FF7A59"></rect><path d="M10 0V40M20 0V40M30 0V40" stroke="#FAF9F6" stroke-width="0.6"></path></svg><span style="display: flex; flex-direction: column"><span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 60px; line-height: .9; color: #FAF9F6">web</span><span class="lbl" style="font-size: 12px; color: #C9B8FF">por tarugo</span></span></div>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 85%; font-weight: 600; font-size: 26px; line-height: 1.3; color: #FAF9F6">Una web que dice lo que hacés y funciona.</p>
+<p class="lbl" style="margin: 0; color: #C9B8FF">Diseño UX · Textos · Desarrollo</p>
+</div>
+<div aria-hidden="true" style="flex: 1 1 420px; min-height: 340px; background: #3F2D6E; border-radius: 2px; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span class="lbl ln" style="position: absolute; top: 22px; left: 50%; margin-left: -150px; width: 300px; border-bottom: 1px solid #C9B8FF; padding-bottom: 4px; font-size: 11px; color: #C9B8FF; text-align: center">↔ 1240 px</span>
+<div style="width: 300px; background: #FAF9F6; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; margin-top: 18px">
+<div style="display: flex; gap: 5px"><span style="width: 7px; height: 7px; background: #DCD3F2"></span><span style="width: 7px; height: 7px; background: #DCD3F2"></span><span style="width: 7px; height: 7px; background: #DCD3F2"></span></div>
+<span class="wb" style="height: 14px; background: #2E1A5C; animation-delay: .1s"></span>
+<span class="wb" style="height: 86px; background: #FF7A59; animation-delay: .3s"></span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><span class="wb" style="height: 54px; background: #F1EEF8; animation-delay: .5s"></span><span class="wb hl" style="height: 54px; background: #F1EEF8; animation-delay: .6s"></span><span class="wb" style="height: 54px; background: #F1EEF8; animation-delay: .7s"></span></div>
+<span class="wb" style="height: 10px; width: 60%; background: #DCD3F2; animation-delay: .8s"></span>
+</div>
+<svg class="cur" width="26" height="26" viewBox="0 0 24 24" style="position: absolute; left: 50%; top: 58%; margin-left: 10px"><path d="M4 3L19 12L12 13.5L9 20Z" fill="#2E1A5C" stroke="#FAF9F6" stroke-width="1.5" stroke-linejoin="miter"></path></svg>
+</div>
+</div>
+
+<div class="panel" data-panel="cons" hidden>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<div style="display: flex; align-items: center; gap: 16px"><svg width="56" height="56" viewBox="0 0 40 40" aria-hidden="true"><path d="M0 0H28L40 12V40H0Z" fill="#9B82EA"></path></svg><span style="display: flex; flex-direction: column"><span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 60px; line-height: .9; color: #FAF9F6">consultoría</span><span class="lbl" style="font-size: 12px; color: #C9B8FF">por tarugo</span></span></div>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 85%; font-weight: 600; font-size: 26px; line-height: 1.3; color: #FAF9F6">Ordenar la base antes de construir arriba.</p>
+<p class="lbl" style="margin: 0; color: #C9B8FF">Diagnóstico · Propuesta de valor · Identidad</p>
+</div>
+<div aria-hidden="true" style="flex: 1 1 420px; min-height: 340px; background: #3F2D6E; border-radius: 2px; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<div class="rnl" style="width: 280px; background: #FAF9F6; padding: 26px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<span class="lbl" style="font-size: 11px; color: #6A4BC4">Diagnóstico</span>
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 20px; height: 20px; box-shadow: inset 0 0 0 2px #2E1A5C; display: flex; align-items: center; justify-content: center"><span class="ck" style="width: 12px; height: 12px; background: #9B82EA; animation-delay: .3s"></span></span><span class="ln" style="height: 8px; width: 150px; background: #2E1A5C; animation-delay: .2s"></span></div>
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 20px; height: 20px; box-shadow: inset 0 0 0 2px #2E1A5C; display: flex; align-items: center; justify-content: center"><span class="ck" style="width: 12px; height: 12px; background: #9B82EA; animation-delay: .8s"></span></span><span class="ln" style="height: 8px; width: 120px; background: #2E1A5C; animation-delay: .7s"></span></div>
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 20px; height: 20px; box-shadow: inset 0 0 0 2px #2E1A5C; display: flex; align-items: center; justify-content: center"><span class="ck" style="width: 12px; height: 12px; background: #9B82EA; animation-delay: 1.3s"></span></span><span class="ln" style="height: 8px; width: 170px; background: #2E1A5C; animation-delay: 1.2s"></span></div>
+</div>
+<span class="lbl fd" style="position: absolute; right: 24px; bottom: 22px; font-size: 11px; color: #C9B8FF; border-top: 1px solid #C9B8FF; padding-top: 4px; animation-delay: 1.6s">medido dos veces, cortado una</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="metodo" class="dk" style="background: #2E1A5C; padding: 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px">
+<span class="lbl" style="color: #C8F04A">Cómo trabajamos</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em; color: #FAF9F6">Cuatro pasos, sin vueltas.</h2>
+<p style="margin: 0; font-size: 17px; color: #C9B8FF">Cada paso encastra con el siguiente.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px">
+<div class="sc s1" style="position: relative; background: #3F2D6E; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span class="num" style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 84px; line-height: .95; letter-spacing: -0.01em; color: #FAF9F6">01</span>
+<h3 style="margin: 8px 0 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px; color: #FAF9F6">Diagnóstico</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9B8FF">Conversamos y revisamos tu presencia actual.</p>
+<span class="bar" aria-hidden="true"></span>
+<span class="jn jt" aria-hidden="true" style="position: absolute; right: -24px; top: 50%; margin-top: -10px; width: 20px; height: 20px; border-radius: 50%; background: #C8F04A; z-index: 2"></span>
+</div>
+<div class="sc s2" style="position: relative; background: #3F2D6E; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span class="num" style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 84px; line-height: .95; letter-spacing: -0.01em; color: #FAF9F6">02</span>
+<h3 style="margin: 8px 0 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px; color: #FAF9F6">Propuesta de valor</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9B8FF">Ponemos en palabras qué te distingue.</p>
+<span class="bar" aria-hidden="true"></span>
+<span class="jn jt" aria-hidden="true" style="position: absolute; right: -24px; top: 50%; margin-top: -10px; width: 20px; height: 20px; border-radius: 50%; background: #C8F04A; z-index: 2"></span>
+</div>
+<div class="sc s3" style="position: relative; background: #3F2D6E; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span class="num" style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 84px; line-height: .95; letter-spacing: -0.01em; color: #FAF9F6">03</span>
+<h3 style="margin: 8px 0 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px; color: #FAF9F6">Identidad y web</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9B8FF">Lo convertimos en imagen, textos y sitio.</p>
+<span class="bar" aria-hidden="true"></span>
+<span class="jn jt" aria-hidden="true" style="position: absolute; right: -24px; top: 50%; margin-top: -10px; width: 20px; height: 20px; border-radius: 50%; background: #FAF9F6; z-index: 2"></span>
+</div>
+<div class="sc sc4 s4" style="position: relative; background: #C8F04A; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span class="num" style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 84px; line-height: .95; letter-spacing: -0.01em; color: #2E1A5C">04</span>
+<h3 style="margin: 8px 0 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px; color: #2E1A5C">Continuidad <span class="lbl" style="font-size: 11px">· opcional</span></h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2E1A5C">Te acompañamos con redes, newsletter o ajustes.</p>
+<span class="bar" aria-hidden="true"></span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="proyectos" style="padding: 120px 0 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; display: flex; flex-direction: column; gap: 48px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding-right: 6%">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<span class="lbl" style="color: #6A4BC4">Proyectos</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">Hecho a mano. Medido al píxel.</h2>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F2D6E; max-width: 420px">Estamos terminando los primeros casos. Todavía no hay nada acá: lo estamos midiendo.</p>
+</div>
+<div class="rv" style="display: flex; gap: 24px; overflow-x: auto; padding: 8px 6% 16px 0; scroll-snap-type: x mandatory">
+<article class="pc" style="flex: 0 0 340px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 2px"><div class="ps" style="width: 340px; aspect-ratio: 4 / 3; background: #F1EEF8; display: flex; align-items: center; justify-content: center; color: #5B4A8A; font-size: 14px">Captura del proyecto</div><span class="lbl rn" style="position: absolute; left: 14px; top: 14px; background: #C8F04A; color: #2E1A5C; font-size: 11px; padding: 6px 12px">En obra</span></div>
+<span class="lbl" style="color: #5B4A8A; font-size: 12px">Proyecto 01 · web por tarugo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">[NOMBRE DEL CLIENTE]</h3>
+</article>
+<article class="pc" style="flex: 0 0 340px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 2px"><div class="ps" style="width: 340px; aspect-ratio: 4 / 3; background: #F1EEF8; display: flex; align-items: center; justify-content: center; color: #5B4A8A; font-size: 14px">Captura del proyecto</div><span class="lbl rn" style="position: absolute; left: 14px; top: 14px; background: #C8F04A; color: #2E1A5C; font-size: 11px; padding: 6px 12px">En obra</span></div>
+<span class="lbl" style="color: #5B4A8A; font-size: 12px">Proyecto 02 · redes por tarugo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">[NOMBRE DEL CLIENTE]</h3>
+</article>
+<article class="pc" style="flex: 0 0 340px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; overflow: hidden; border-radius: 2px"><div class="ps" style="width: 340px; aspect-ratio: 4 / 3; background: #F1EEF8; display: flex; align-items: center; justify-content: center; color: #5B4A8A; font-size: 14px">Captura del proyecto</div><span class="lbl rn" style="position: absolute; left: 14px; top: 14px; background: #C8F04A; color: #2E1A5C; font-size: 11px; padding: 6px 12px">En obra</span></div>
+<span class="lbl" style="color: #5B4A8A; font-size: 12px">Proyecto 03 · consultoría por tarugo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">[NOMBRE DEL CLIENTE]</h3>
+</article>
+<a class="pc dk" href="mailto:hola@agenciatarugo.com.ar?subject=Quiero%20agendar%20una%20charla" style="flex: 0 0 340px; scroll-snap-align: start; aspect-ratio: 4 / 3; height: 255px; background: #2E1A5C; border-radius: 2px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none">
+<span class="lbl" style="color: #C8F04A">Proyecto 04</span>
+<span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; line-height: 1.15; color: #FAF9F6">¿El próximo es el tuyo? <span style="color: #C8F04A">Hablemos <span class="ar">→</span></span></span>
+</a>
+</div>
+</div>
+</section>
+
+<section id="nosotros" style="background: #F1EEF8; padding: 120px 6%; box-sizing: border-box">
+<div class="rv" style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px">
+<span class="lbl" style="color: #6A4BC4">Por qué nosotros</span>
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap">
+<span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(112px, 13vw, 184px); line-height: .85; letter-spacing: -0.01em; color: #6A4BC4">+11</span>
+<span style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 28px; line-height: 1.15; max-width: 260px">años en comunicación estratégica</span>
+</div>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3F2D6E">Venimos de la comunicación institucional: armamos áreas desde cero y trabajamos en equipo con diseño, redacción y contenido audiovisual. Esa misma mirada es la que aplicamos a tu marca.</p>
+</div>
+<div style="flex: 1.6 1 660px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; align-items: flex-start">
+<figure class="cara" style="margin: 150px 0 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="width: 150px; height: 150px; border-radius: 2px; background: #9B82EA; overflow: hidden">
+<svg width="100%" height="100%" viewBox="0 0 200 200" role="img" aria-label="Caricatura de Agustín">
+<path d="M54 200 C54 166 72 150 100 150 C128 150 146 166 146 200 Z" fill="#2E1A5C"></path>
+<rect x="91" y="128" width="18" height="26" rx="6" fill="#F0C6A4"></rect>
+<path d="M88 150 L100 162 L112 150 Z" fill="#F0C6A4"></path>
+<circle cx="66" cy="104" r="7.5" fill="#F0C6A4"></circle><circle cx="134" cy="104" r="7.5" fill="#F0C6A4"></circle>
+<ellipse cx="100" cy="100" rx="34" ry="38" fill="#F0C6A4"></ellipse>
+<ellipse cx="88" cy="74" rx="10" ry="5" fill="#F8DCC4"></ellipse>
+<path d="M67 106 C68 136 84 144 100 144 C116 144 132 136 133 106 C127 124 116 130 100 130 C84 130 73 124 67 106 Z" fill="#6B4E3D"></path>
+<circle cx="87" cy="104" r="3.6" fill="#2E1A5C"></circle><circle cx="113" cy="104" r="3.6" fill="#2E1A5C"></circle>
+<path d="M81 94 L92 92 M108 92 L119 94" stroke="#2E1A5C" stroke-width="2.6" stroke-linecap="round"></path>
+<circle cx="79" cy="116" r="4.5" fill="#F5A98F"></circle><circle cx="121" cy="116" r="4.5" fill="#F5A98F"></circle>
+<path d="M90 120 Q100 129 110 120" stroke="#2E1A5C" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+</svg>
+</div>
+<figcaption style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">Agustín</figcaption>
+</figure>
+<figure class="cara" style="margin: 70px 0 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="width: 195px; height: 195px; border-radius: 2px; background: #C9B8FF; overflow: hidden">
+<svg width="100%" height="100%" viewBox="0 0 200 200" role="img" aria-label="Caricatura de Suad">
+<path d="M60 104 C58 60 80 50 100 50 C120 50 142 60 140 104 L142 158 C130 166 70 166 58 158 Z" fill="#7A4A2A"></path>
+<path d="M54 200 C54 166 72 150 100 150 C128 150 146 166 146 200 Z" fill="#2E1A5C"></path>
+<rect x="91" y="128" width="18" height="26" rx="6" fill="#E8B892"></rect>
+<path d="M88 150 L100 162 L112 150 Z" fill="#E8B892"></path>
+<circle cx="66" cy="104" r="7.5" fill="#E8B892"></circle><circle cx="134" cy="104" r="7.5" fill="#E8B892"></circle>
+<ellipse cx="100" cy="100" rx="34" ry="38" fill="#E8B892"></ellipse>
+<circle cx="87" cy="104" r="3.6" fill="#2E1A5C"></circle><circle cx="113" cy="104" r="3.6" fill="#2E1A5C"></circle>
+<path d="M81 94 L92 92 M108 92 L119 94" stroke="#2E1A5C" stroke-width="2.6" stroke-linecap="round"></path>
+<circle cx="79" cy="116" r="4.5" fill="#F5A98F"></circle><circle cx="121" cy="116" r="4.5" fill="#F5A98F"></circle>
+<path d="M90 120 Q100 129 110 120" stroke="#2E1A5C" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M65 100 C64 66 82 56 100 56 C122 56 137 68 135 98 C124 84 108 76 90 76 C80 82 70 90 65 100 Z" fill="#7A4A2A"></path>
+<circle cx="66" cy="116" r="3" fill="#C8F04A"></circle><circle cx="134" cy="116" r="3" fill="#C8F04A"></circle>
+</svg>
+</div>
+<figcaption style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">Suad</figcaption>
+</figure>
+<figure class="cara" style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div style="width: 250px; height: 250px; border-radius: 2px; background: #C8F04A; overflow: hidden">
+<svg width="100%" height="100%" viewBox="0 0 200 200" role="img" aria-label="Caricatura de Ana">
+<circle cx="62" cy="80" r="15" fill="#3B2416"></circle><circle cx="58" cy="104" r="15" fill="#3B2416"></circle><circle cx="62" cy="128" r="14" fill="#3B2416"></circle><circle cx="70" cy="148" r="12" fill="#3B2416"></circle><circle cx="138" cy="80" r="15" fill="#3B2416"></circle><circle cx="142" cy="104" r="15" fill="#3B2416"></circle><circle cx="138" cy="128" r="14" fill="#3B2416"></circle><circle cx="130" cy="148" r="12" fill="#3B2416"></circle><circle cx="74" cy="60" r="15" fill="#3B2416"></circle><circle cx="126" cy="60" r="15" fill="#3B2416"></circle><circle cx="92" cy="50" r="15" fill="#3B2416"></circle><circle cx="110" cy="50" r="15" fill="#3B2416"></circle>
+<path d="M54 200 C54 166 72 150 100 150 C128 150 146 166 146 200 Z" fill="#FF7A59"></path>
+<rect x="91" y="128" width="18" height="26" rx="6" fill="#F2CBA8"></rect>
+<path d="M88 150 L100 162 L112 150 Z" fill="#F2CBA8"></path>
+<circle cx="66" cy="104" r="7.5" fill="#F2CBA8"></circle><circle cx="134" cy="104" r="7.5" fill="#F2CBA8"></circle>
+<ellipse cx="100" cy="100" rx="34" ry="38" fill="#F2CBA8"></ellipse>
+<circle cx="87" cy="104" r="3.6" fill="#2E1A5C"></circle><circle cx="113" cy="104" r="3.6" fill="#2E1A5C"></circle>
+<path d="M81 94 L92 92 M108 92 L119 94" stroke="#2E1A5C" stroke-width="2.6" stroke-linecap="round"></path>
+<circle cx="79" cy="116" r="4.5" fill="#F5A98F"></circle><circle cx="121" cy="116" r="4.5" fill="#F5A98F"></circle>
+<path d="M90 120 Q100 129 110 120" stroke="#2E1A5C" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<circle cx="74" cy="78" r="11" fill="#3B2416"></circle><circle cx="88" cy="68" r="11" fill="#3B2416"></circle><circle cx="102" cy="66" r="11" fill="#3B2416"></circle><circle cx="116" cy="70" r="11" fill="#3B2416"></circle><circle cx="128" cy="80" r="10" fill="#3B2416"></circle><circle cx="68" cy="92" r="8" fill="#3B2416"></circle><circle cx="132" cy="94" r="8" fill="#3B2416"></circle>
+</svg>
+</div>
+<figcaption style="font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">Ana</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<span class="lbl" style="color: #6A4BC4">Lo que traemos</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">Experiencia que se nota en cada proyecto.</h2>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<div class="fc" style="background: #FFFDFB; border: 1px solid #DCD3F2; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span class="ti" style="width: 56px; height: 56px; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E1A5C" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21h18"></path><path d="M5 21V9l7-5 7 5v12"></path><path d="M10 21v-5h4v5"></path></svg></span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">Comunicación institucional</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F2D6E">Armamos áreas de comunicación desde cero y coordinamos diseño, redacción y audiovisual.</p>
+</div>
+<div class="fc" style="background: #FFFDFB; border: 1px solid #DCD3F2; border-radius: 2px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span class="ti" style="width: 56px; height: 56px; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E1A5C" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M10 6h11"></path><path d="M10 12h11"></path><path d="M10 18h11"></path><path d="M3 6l1.5 1.5L7 5"></path><path d="M3 12l1.5 1.5L7 11"></path><path d="M3 18l1.5 1.5L7 17"></path></svg></span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 22px">Procesos claros</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3F2D6E">Trabajamos con un sistema ordenado: siempre sabés en qué etapa está tu proyecto.</p>
+</div>
+</div>
+<div class="rv" style="background: #2E1A5C; border-radius: 2px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div aria-hidden="true" style="display: flex; align-items: center; flex: none; position: relative"><span style="width: 64px; height: 34px; background: #FAF9F6"></span><span style="width: 8px"></span><span style="width: 64px; height: 34px; background: #FAF9F6"></span><span style="position: absolute; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #C8F04A"></span></div>
+<p style="flex: 1 1 420px; margin: 0; font-family: Archivo, sans-serif; font-stretch: 85%; font-weight: 600; font-size: 26px; line-height: 1.35; color: #FAF9F6">Especialistas en Comunicación Corporativa, narrativas transmedia, experiencia de usuario (UX) y email marketing.</p>
+</div>
+</div>
+</section>
+
+<section id="equipo" style="background: #F1EEF8; padding: 120px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<span class="lbl" style="color: #6A4BC4">Quiénes somos</span>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(44px, 5.6vw, 72px); line-height: 0.96; letter-spacing: -0.005em">Dos áreas, una sola estrategia.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3F2D6E">Cada proyecto pasa por las dos áreas, para que lo que dice tu marca y cómo se ve tu web vayan en la misma dirección.</p>
+</div>
+<div class="rv" style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<div class="dk" style="background: #2E1A5C; border-radius: 2px; padding: 44px; display: flex; flex-direction: column; gap: 16px">
+<span class="rn" style="align-self: flex-start; background: #C8F04A; color: #2E1A5C; font-size: 13px; font-weight: 600; padding: 6px 14px">Estrategia y contenidos</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 30px; color: #FAF9F6">Comunicación digital</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C9B8FF">Diagnóstico, propuesta de valor, identidad, textos, redes, newsletter y prensa.</p>
+</div>
+<div style="background: #6A4BC4; border-radius: 2px; padding: 44px; display: flex; flex-direction: column; gap: 16px">
+<span class="rn" style="align-self: flex-start; background: #FAF9F6; color: #2E1A5C; font-size: 13px; font-weight: 600; padding: 6px 14px">Diseño y desarrollo</span>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: 30px; color: #FAF9F6">Área web</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #FAF9F6">Diseño del sitio, experiencia de usuario, desarrollo y puesta online.</p>
+</div>
+<span class="jn" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -32px 0 0 -32px; border-radius: 50%; background: #C8F04A; border: 8px solid #F1EEF8; z-index: 2"></span>
+</div>
+</div>
+</section>
+
+<section id="contacto" class="dk" style="position: relative; overflow: hidden; background: #2E1A5C; padding: 140px 6% 180px; box-sizing: border-box">
+<div class="cta-e" aria-hidden="true" style="position: absolute; right: -60px; bottom: -40px; width: 520px; height: 300px">
+<span class="ce" style="position: absolute; right: 0; top: 0; width: 460px; height: 120px; background: #FAF9F6"></span>
+<span class="ce" style="position: absolute; right: 0; top: 168px; width: 460px; height: 120px; background: #FAF9F6"></span>
+<span class="cg" style="position: absolute; right: 190px; top: 98px; width: 92px; height: 92px; border-radius: 50%; background: #C8F04A; z-index: 2"></span>
+</div>
+<div class="rv" style="position: relative; z-index: 3; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
+<span class="lbl" style="color: #C8F04A">Contacto</span>
+<h2 style="margin: 0; max-width: 700px; font-family: Archivo, sans-serif; font-stretch: 70%; font-weight: 900; font-size: clamp(56px, 7.5vw, 104px); line-height: 0.94; letter-spacing: -0.005em; color: #FAF9F6">¿Tu presencia online no refleja tu trabajo? <span style="color: #C8F04A">¿Lo armamos?</span></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; line-height: 1.6; color: #C9B8FF">Una charla inicial de 30 minutos para conocer tu proyecto. Te decimos cuánto sale y cuándo está.</p>
+<a class="bp rn" href="mailto:hola@agenciatarugo.com.ar?subject=Quiero%20agendar%20una%20charla" style="text-decoration: none; font-weight: 600; font-size: 18px; padding: 0 34px; min-height: 60px; display: inline-flex; align-items: center; gap: 10px">Hablemos <span class="ar">→</span></a>
+</div>
+</section>
+
+<footer class="dk" style="background: #2E1A5C; border-top: 1px solid #4C3489; padding: 36px 6%; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; padding-right: 110px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<img src="tarugo-logo-alternativa.svg" alt="tarugo" style="height: 32px; width: auto; display: block">
+<span style="display: flex; gap: 2px">
+<a class="socd" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram de Tarugo" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6" fill="none" stroke="currentColor" stroke-width="2.2"></rect><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"></circle><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"></circle></svg></a>
+<a class="socd" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn de Tarugo" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><mask id="lif"><rect width="24" height="24" fill="#fff"></rect><rect x="5.6" y="9.4" width="2.8" height="9" fill="#000"></rect><circle cx="7" cy="6.4" r="1.65" fill="#000"></circle><path d="M10.6 9.4h2.7v1.25c.45-.85 1.5-1.45 2.85-1.45 2.3 0 3 1.5 3 3.6v5.6h-2.8v-4.9c0-1.05-.3-1.8-1.35-1.8s-1.6.75-1.6 1.8v4.9h-2.8z" fill="#000"></path></mask><rect x="2" y="2" width="20" height="20" rx="3.4" fill="currentColor" mask="url(#lif)"></rect></svg></a>
+</span>
+<span class="lbl" style="margin-left: auto; font-size: 12px; color: #C9B8FF; border-top: 1px solid #C9B8FF; padding-top: 6px">Comunicación con oficio.</span>
+</div>
+</footer>
+
+<a class="wa rn" href="https://wa.me/5491153781983?text=Hola%20Tarugo%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp al 11 5378 1983" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; height: 60px; padding: 0 8px; box-sizing: border-box">
+<span class="wa-t" style="font-weight: 600; font-size: 15px; white-space: nowrap; padding-left: 6px">Escribinos</span>
+<span style="width: 44px; height: 44px; background: #C8F04A; color: #2E1A5C; display: inline-flex; align-items: center; justify-content: center; flex: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.6 8.6 0 1 1 8 19.3z"></path><path d="M9.2 8.3c.3-.6.9-.6 1.2 0l.6 1.4c.1.3 0 .6-.2.8l-.5.5c.6 1.2 1.6 2.2 2.8 2.8l.5-.5c.2-.2.5-.3.8-.2l1.4.6c.6.3.6.9 0 1.2-.7.5-1.6.7-2.4.4-2.2-.8-3.9-2.5-4.7-4.7-.3-.8-.1-1.7.5-2.3z"></path></svg></span>
+</a>
+
+</div>
+<script>
+document.querySelectorAll('[data-tab]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-tab');
+    document.querySelectorAll('[data-tab]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==t;});
+  });
+});
+</script>
+</body>
+</html>
